@@ -4,7 +4,9 @@
 
 ## 📥 Скачать АвтоКлин 1.63
 
-**[Скачать AutoKlin_1.63.apk](https://raw.githubusercontent.com/prostokosmosjk-art/AutoKlin/main/AutoKlin_1.63.apk)** (13,12 МиБ)
+[![Скачивания релизов](https://img.shields.io/github/downloads/prostokosmosjk-art/AutoKlin/total?label=Downloads&color=2563eb)](https://github.com/prostokosmosjk-art/AutoKlin/releases)
+
+**[Скачать AutoKlin_1.63.apk](https://github.com/prostokosmosjk-art/AutoKlin/releases/download/v1.63/AutoKlin_1.63.apk)** (12,91 МиБ)
 
 [Страница APK на GitHub](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/AutoKlin_1.63.apk) · [Тема на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628)
 
