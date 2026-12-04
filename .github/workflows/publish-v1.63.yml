@@ -21,7 +21,10 @@ jobs:
             echo "Release already exists; no changes made."
             exit 0
           fi
+          git init -q source
+          git -C source remote add origin "https://github.com/$GH_REPO.git"
+          git -C source fetch --quiet --depth=1 origin "$GITHUB_SHA"
           mkdir -p assets
-          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/AutoKlin_1.63.apk?ref=$GITHUB_SHA" > assets/AutoKlin_1.63.apk
+          git -C source show "FETCH_HEAD:AutoKlin_1.63.apk" > assets/AutoKlin_1.63.apk
           test "$(git hash-object assets/AutoKlin_1.63.apk)" = 08ba664091fe5b69523b664ab7a7d139e82fd14b
           gh release create v1.63 assets/AutoKlin_1.63.apk --target "$GITHUB_SHA" --title "АвтоКлин 1.63" --notes "Интеллектуальная очистка Android, локальный и удалённый ADB, обслуживание Android TV, автоматизация, файловый менеджер. Обновлены меню ADB, пульты и интерфейс. Разработчик: JKOnly." --latest
