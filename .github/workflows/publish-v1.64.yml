@@ -1,0 +1,38 @@
+name: Publish AutoKlin v1.64
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-v1.64.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-autoklin-v1-64
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Verify and publish release assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view v1.64 >/dev/null 2>&1; then
+            echo "Release already exists; no changes made."
+            exit 0
+          fi
+          git init -q source
+          git -C source remote add origin "https://github.com/$GH_REPO.git"
+          git -C source fetch --quiet --depth=1 origin "$GITHUB_SHA"
+          mkdir -p assets
+          git -C source show "FETCH_HEAD:AutoKlin_1.64.apk" > assets/AutoKlin_1.64.apk
+          test "$(git hash-object assets/AutoKlin_1.64.apk)" = 3a422beb5ff62728b15b4aa5eccadbf9dcc53d74
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          aapt="$(find "$sdk/build-tools" -type f -name aapt | sort -V | tail -n 1)"
+          test -x "$aapt"
+          badging="$("$aapt" dump badging assets/AutoKlin_1.64.apk)"
+          grep -F "package: name='ru.jkonly.appcleaner'" <<< "$badging" | grep -F "versionName='1.64'"
+          gh release create v1.64 assets/AutoKlin_1.64.apk --target "$GITHUB_SHA" --title "АвтоКлин 1.64" --notes "Улучшен контроль удалённого ADB и ограниченное восстановление соединения перед операцией с проверкой идентичности устройства. Исправлены запуск установки APK после выбора файла и завершение передачи файлов на старых версиях Android, включая Android TV 9. Расширены диагностические журналы ADB и файловых операций. Android 8.0+. Разработчик: JKOnly. Подробнее: https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146446810" --latest
