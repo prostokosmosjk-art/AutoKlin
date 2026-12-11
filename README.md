@@ -6,7 +6,7 @@
 
 [![Скачивания релизов](https://img.shields.io/github/downloads/prostokosmosjk-art/AutoKlin/total?label=Downloads&color=2563eb)](https://github.com/prostokosmosjk-art/AutoKlin/releases)
 
-**[Скачать AutoKlin_1.64.apk](https://raw.githubusercontent.com/prostokosmosjk-art/AutoKlin/main/AutoKlin_1.64.apk)** (12,91 МиБ)
+**[Скачать AutoKlin_1.64.apk](https://github.com/prostokosmosjk-art/AutoKlin/releases/download/v1.64/AutoKlin_1.64.apk)** (12,91 МиБ)
 
 [Страница APK на GitHub](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/AutoKlin_1.64.apk) · [Обновление 1.64 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146446810) · [Тема на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628)
 
