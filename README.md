@@ -8,11 +8,11 @@
 
 **[Скачать AutoKlin_1.64.apk](https://github.com/prostokosmosjk-art/AutoKlin/releases/download/v1.64/AutoKlin_1.64.apk)** (12,91 МиБ)
 
-[Страница APK на GitHub](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/AutoKlin_1.64.apk) · [Обновление 1.64 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146446810) · [Тема на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628)
+[Страница APK на GitHub](https://github.com/prostokosmosjk-art/AutoKlin/releases/tag/v1.64) · [Обновление 1.64 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146446810) · [Тема на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628)
 
 Актуальная версия: **1.64** (10.12.2026). Корректирующее обновление удалённого ADB и передачи файлов.
 
-Предыдущие версии: [1.63](https://github.com/prostokosmosjk-art/AutoKlin/releases/download/v1.63/AutoKlin_1.63.apk) · [1.62](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/AutoKlin_1.62.apk) · [1.60](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/AutoKlin_1.60.apk) · [1.42 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146291380) · [1.39 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146288580) · [1.38](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/AutoKlin_1.38.apk) · [1.35](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/AutoKlin_1.35.apk) · [1.34](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/AutoKlin_1.34.apk) · [1.31](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/AutoKlin_1.31.apk).
+Предыдущие версии: [1.63](https://github.com/prostokosmosjk-art/AutoKlin/releases/download/v1.63/AutoKlin_1.63.apk) · [1.62](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.62.apk) · [1.60](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.60.apk) · [1.42 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146291380) · [1.39 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146288580) · [1.38](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.38.apk) · [1.35](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.35.apk) · [1.34](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.34.apk) · [1.31](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.31.apk).
 
 ## Основные возможности
 
