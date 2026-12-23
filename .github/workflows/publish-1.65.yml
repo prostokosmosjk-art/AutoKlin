@@ -1,0 +1,34 @@
+name: Publish 1.65 release
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-1.65.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish APKs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test -s archive/AutoKlin_1.65.apk
+          cat > /tmp/notes.md <<'EOF'
+          - Улучшена синхронизация изображения и звука.
+          - Добавлено автоматическое восстановление захвата звука при сбоях.
+          - Улучшена стабильность передачи звука, добавлены предупреждения об отсутствии звука и разрешений.
+          - Улучшено отображение состояния трансляции; кнопка остановки выделена красным.
+          - Расширены диагностические журналы.
+          - Встроенный TV Server обновлён до 1.06; добавлена автоматическая ресинхронизация звука.
+          Android 8.0+. Разработчик: JKOnly.
+          https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146646023
+          EOF
+          if gh release view v1.65 >/dev/null 2>&1; then
+            gh release upload v1.65 archive/AutoKlin_1.65.apk
+          else
+            gh release create v1.65 archive/AutoKlin_1.65.apk --title 'АвтоКлин 1.65' --notes-file /tmp/notes.md --target "$GITHUB_SHA"
+          fi
