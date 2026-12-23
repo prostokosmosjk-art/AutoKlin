@@ -6,9 +6,9 @@
 
 [![Скачивания релизов](https://img.shields.io/github/downloads/prostokosmosjk-art/AutoKlin/total?label=Downloads&color=2563eb)](https://github.com/prostokosmosjk-art/AutoKlin/releases)
 
-**[Скачать AutoKlin_1.65.apk](https://github.com/prostokosmosjk-art/AutoKlin/raw/main/archive/AutoKlin_1.65.apk)** (12,91 МиБ)
+**[Скачать AutoKlin_1.65.apk](https://github.com/prostokosmosjk-art/AutoKlin/releases/download/v1.65/AutoKlin_1.65.apk)** (12,91 МиБ)
 
-[Страница APK на GitHub](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.65.apk) · [Обновление 1.65 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146646023) · [Тема на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628)
+[Страница APK на GitHub](https://github.com/prostokosmosjk-art/AutoKlin/releases/tag/v1.65) · [Обновление 1.65 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146646023) · [Тема на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628)
 
 Актуальная версия: **1.65** (23.12.2026). Улучшения трансляции звука и встроенного TV Server.
 
