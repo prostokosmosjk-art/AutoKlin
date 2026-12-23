@@ -2,17 +2,17 @@
 
 **АвтоКлин** — приложение для интеллектуальной очистки и комплексного обслуживания Android. Автоматическая очистка кэша и данных, удаление приложений с проверкой доступных остатков, анализ памяти и адаптивное самообучение. Поддерживаются стандартная очистка, ADB по Wi-Fi и ROOT. Дополнительно — локальное и удалённое управление по ADB, специальные разрешения Android, обслуживание Android TV, файловый менеджер, беспроводная трансляция и автоматизация пользовательских действий.
 
-## 📥 Скачать АвтоКлин 1.64
+## 📥 Скачать АвтоКлин 1.65
 
 [![Скачивания релизов](https://img.shields.io/github/downloads/prostokosmosjk-art/AutoKlin/total?label=Downloads&color=2563eb)](https://github.com/prostokosmosjk-art/AutoKlin/releases)
 
-**[Скачать AutoKlin_1.64.apk](https://github.com/prostokosmosjk-art/AutoKlin/releases/download/v1.64/AutoKlin_1.64.apk)** (12,91 МиБ)
+**[Скачать AutoKlin_1.65.apk](https://github.com/prostokosmosjk-art/AutoKlin/raw/main/archive/AutoKlin_1.65.apk)** (12,91 МиБ)
 
-[Страница APK на GitHub](https://github.com/prostokosmosjk-art/AutoKlin/releases/tag/v1.64) · [Обновление 1.64 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146446810) · [Тема на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628)
+[Страница APK на GitHub](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.65.apk) · [Обновление 1.65 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146646023) · [Тема на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628)
 
-Актуальная версия: **1.64** (10.12.2026). Корректирующее обновление удалённого ADB и передачи файлов.
+Актуальная версия: **1.65** (23.12.2026). Улучшения трансляции звука и встроенного TV Server.
 
-Предыдущие версии: [1.63](https://github.com/prostokosmosjk-art/AutoKlin/releases/download/v1.63/AutoKlin_1.63.apk) · [1.62](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.62.apk) · [1.60](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.60.apk) · [1.42 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146291380) · [1.39 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146288580) · [1.38](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.38.apk) · [1.35](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.35.apk) · [1.34](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.34.apk) · [1.31](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.31.apk).
+Предыдущие версии: [1.64](https://github.com/prostokosmosjk-art/AutoKlin/releases/download/v1.64/AutoKlin_1.64.apk) · [1.63](https://github.com/prostokosmosjk-art/AutoKlin/releases/download/v1.63/AutoKlin_1.63.apk) · [1.62](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.62.apk) · [1.60](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.60.apk) · [1.42 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146291380) · [1.39 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146288580) · [1.38](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.38.apk) · [1.35](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.35.apk) · [1.34](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.34.apk) · [1.31](https://github.com/prostokosmosjk-art/AutoKlin/blob/main/archive/AutoKlin_1.31.apk).
 
 ## Основные возможности
 
@@ -26,7 +26,7 @@
 - **Обслуживание Android TV:** мастер подготовки, управление лаунчерами с резервным копированием и восстановлением APK, библиотека APK и групповая установка, DNS-профили и поиск потенциально рекламных компонентов с обратимым отключением поддерживаемых компонентов.
 - **ROOT:** расширенный локальный и удалённый доступ при предоставлении прав суперпользователя, очистка внутреннего и внешнего кэша на устройствах без штатной команды индивидуальной очистки кэша.
 - **Двухпанельный файловый менеджер:** полноэкранный интерфейс, передача файлов между устройствами, копирование, поиск, сортировка, контроль целостности по SHA-256, защита от случайной перезаписи, совместимый механизм завершения передачи файлов на старых версиях Android и расширенный доступ к удалённой файловой системе через ROOT.
-- **Мультимедиа и AutoKlin Cast:** беспроводная трансляция экрана смартфона со звуком по локальной сети, обратная трансляция, дистанционное управление телевизором, обновляемые снимки и запись экрана. Собственный TV Server 1.05 с установкой, обновлением и запуском через ADB и Wireless ADB по запросу пользователя, самостоятельным подключением без ADB, резервным поиском сервера по IP и сохранением APK для ручной установки. [Отдельный проект AutoKlin Cast TV на GitHub](https://github.com/prostokosmosjk-art/AutoKlinCastTV) · [Подробности AutoKlin Cast на 4PDA](https://4pda.to/forum/index.php?showtopic=1130750&view=findpost&p=146291333).
+- **Мультимедиа и AutoKlin Cast:** беспроводная трансляция экрана смартфона со звуком по локальной сети, обратная трансляция, дистанционное управление телевизором, обновляемые снимки и запись экрана. Собственный TV Server 1.06 с установкой, обновлением и запуском через ADB и Wireless ADB по запросу пользователя, самостоятельным подключением без ADB, резервным поиском сервера по IP и сохранением APK для ручной установки. [Отдельный проект AutoKlin Cast TV на GitHub](https://github.com/prostokosmosjk-art/AutoKlinCastTV) · [Подробности AutoKlin Cast на 4PDA](https://4pda.to/forum/index.php?showtopic=1130750&view=findpost&p=146291333).
 - **Обучаемая автоматизация:** собственные сценарии, локальные предварительно обученные текстовая, визуальная и свёрточная нейросети, накопительное самообучение, адаптивный анализ экрана, поиск с прокруткой в четырёх направлениях, таймеры, расписание и импорт/экспорт JSON. Поддерживаются пробуждение и повторная блокировка устройства при наличии необходимых разрешений.
 - **Адаптивный интерфейс:** единый стиль JKOnly со скруглёнными кнопками, карточками и диалогами, синим акцентом, светлой и тёмной темой. Автоматический, системный и ручной масштаб (70–120%) без изменения системного DPI Android. Компактные меню сценариев и дополнительные действия.
 - **Интеллектуальная библиотека:** 12 тематических ветвей, 208 узлов и более 1060 уникальных названий и синонимов, словарь сценариев из 687 выражений, альтернативные маршруты навигации и обработка различных ответов ADB. Основные языки распознавания — русский и английский.
@@ -37,6 +37,17 @@
 В разделе «Помощь / настройка → Память автоматизации» можно управлять накопленным опытом и управлять обучением очистке кэша, данных и удалению приложений. При затруднении программа ожидает помощи пользователя, анализирует элементы после ручной прокрутки и сохраняет допустимые действия только после проверки результата. При последующих операциях используется изученное название, затем штатные синонимы и смысловая библиотека.
 
 Память хранится локально, учитывает прошивку и язык интерфейса. Экспорт и импорт в формате `.aklearn` позволяют переносить опыт между совместимыми устройствами и объединять записи без дублирования. Для пользовательских сценариев предусмотрена отдельная библиотека с импортом и экспортом JSON. Обучение и нейросетевое распознавание выполняются локально, без облачных сервисов. Пользовательские сценарии можно запускать из плавающей панели и по расписанию.
+
+## Что нового в 1.65 — 23.12.2026
+
+- Улучшена синхронизация изображения и звука.
+- Добавлено автоматическое восстановление захвата звука при сбоях.
+- Улучшена стабильность передачи звука, добавлены предупреждения об отсутствии звука и разрешений.
+- Улучшено отображение состояния трансляции; кнопка остановки выделена красным.
+- Расширены диагностические журналы.
+- Встроенный TV Server обновлён до 1.06; добавлена автоматическая ресинхронизация звука.
+
+[Обновление 1.65 на 4PDA](https://4pda.to/forum/index.php?showtopic=1130628&view=findpost&p=146646023)
 
 ## Что нового в 1.64 — 10.12.2026
 
@@ -142,9 +153,9 @@
 
 ## Требования и сведения о приложении
 
-- **Версия:** 1.64
+- **Версия:** 1.65
 - **Архитектуры CPU:** Universal
-- **Встроенный TV Server:** 1.05
+- **Встроенный TV Server:** 1.06
 - **Имя пакета:** `ru.jkonly.appcleaner`
 - **Android:** 8.0 и выше (API 26) для установки АвтоКлина
 - **Язык интерфейса:** русский
